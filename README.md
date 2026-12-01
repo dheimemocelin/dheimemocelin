@@ -19,17 +19,13 @@
 
 ---
 
-<img align="right" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheimemocelin&hide=html,jupyter%20notebook&langs_count=6&layout=compact&show_icons=true&hide_border=true&theme=transparent&title_color=4a86d1&custom_title=Most%20used%20languages" alt="Most used languages">
+Sou formado em Análise e Desenvolvimento de Sistemas e atuo há mais de seis anos com dados, tecnologia e inteligência de negócios.
 
-Olá! Sou o Dheime! 👋
+Hoje, meu trabalho está voltado à **AI Engineering**, com foco no desenvolvimento de agentes de IA, aplicações com LLMs, sistemas RAG e integração com arquiteturas de dados.
 
-Atuo na interseção entre **Engenharia de IA, Engenharia de Dados e Inteligência de Mercado**, desenvolvendo soluções que conectam dados, sistemas e operações de negócio.
+Tenho interesse especial em **Forward Deployed Engineering**, unindo engenharia de software e conhecimento de negócio para levar soluções de IA do problema à produção.
 
-Minha trajetória passa por **Analytics, BI, automação e integração de sistemas** até a construção de aplicações com LLMs, agentes de IA, RAG e arquiteturas de dados. Tenho experiência em diferentes setores, como automotivo, agronegócio, energia e serviços financeiros.
-
-Meu foco é **Forward Deployed AI Engineering**: trabalhar próximo às operações, entender o problema, projetar a solução e acompanhar sua implementação e evolução.
-
-Acredito em engenharia orientada a resultados, com atenção à arquitetura, testes, observabilidade e confiabilidade.
+Também desenvolvo projetos open source relacionados a Agentic AI, arquitetura de agentes, skills e avaliação de sistemas de IA.
 
 </details>
 
@@ -62,6 +58,8 @@ Toolkit de engenharia para agentes de IA, com skills reutilizáveis, responsabil
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/EXPLORE%20REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dheimemocelin?tab=repositories)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/dheimefernando)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dheime-mocelin-8a002b1ab/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dheimemocelin?tab=repositories)
 
 </div>
