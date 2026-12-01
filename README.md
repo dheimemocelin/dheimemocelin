@@ -21,11 +21,11 @@
 
 Fala, pessoal! Eu sou o Dheime! 👋
 
-Atuo há mais de seis anos nas áreas de **Dados, Inteligência Artificial e Desenvolvimento de Software**. Atualmente, meu trabalho está voltado à **AI Engineering**, com foco em **Agentic AI, LLMs e sistemas RAG**. Minhas principais tecnologias são **Python, LangGraph, OpenAI, Anthropic, FastAPI, PostgreSQL, Docker e AWS**.
+Atuo há mais de seis anos nas áreas de **Dados, Inteligência Artificial e Desenvolvimento de Software**. Atualmente, meu foco é **AI Engineering**, com ênfase em arquiteturas de agentes de IA, LLMs, Fine-Tuning, RAG, GraphRAG e Agentic RAG.
 
-Meu background é em **Dados e Analytics**, passando por Business Intelligence, Engenharia de Dados e integração de sistemas até chegar à inteligência artificial aplicada. Essa trajetória me permite atuar desde a construção de arquiteturas de dados até o desenvolvimento de aplicações e agentes de IA em produção.
+Meu background é em **Dados e Analytics**, passando por Business Intelligence, Engenharia de Dados e integração de sistemas até chegar à inteligência artificial aplicada. Minhas principais tecnologias incluem **Python, LangChain, LangGraph, OpenAI, Anthropic, Databricks, MLflow, FastAPI, PostgreSQL e Docker**.
 
-Como **Forward Deployed AI Engineer**, combino engenharia de software, dados e conhecimento de negócio para resolver problemas reais, sempre buscando boas práticas de arquitetura, testes e observabilidade.
+Como **Forward Deployed AI Engineer**, combino engenharia de software, arquitetura de dados e inteligência artificial para resolver problemas de negócio, desde a concepção da solução até sua implantação, avaliação e observabilidade em produção.
 
 </details>
 
