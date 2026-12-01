@@ -32,17 +32,20 @@ Como **Forward Deployed AI Engineer**, combino engenharia de software, dados e c
 ---
 
 <details>
-<summary>Technology stack</summary>
+<summary>Engineering Stack</summary>
 
 <br>
 
-| Domain | Technologies |
+| Domain | Technologies & Concepts |
 | :--- | :--- |
 | **Languages & Backend** | Python · SQL · TypeScript · FastAPI |
-| **AI & Agentic Systems** | OpenAI · Anthropic · LangGraph · RAG · MCP · Agent Skills |
-| **Data Engineering** | PostgreSQL · pgvector · DuckDB · BigQuery · Airflow |
-| **Infrastructure** | Docker · AWS · REST APIs |
-| **Analytics & Integration** | Power BI · CRM & ERP integrations |
+| **Generative AI** | OpenAI · Anthropic · Hugging Face · Transformers · Fine-Tuning · LoRA · QLoRA |
+| **Agentic AI** | LangGraph · LangChain · CrewAI · OpenAI Agents SDK · MCP · Agent Skills |
+| **Knowledge & Retrieval** | RAG · GraphRAG · Agentic RAG · Knowledge Graphs · pgvector |
+| **Data Engineering** | Databricks · Apache Spark · Airflow · PostgreSQL · DuckDB · BigQuery |
+| **AI Infrastructure & Operations** | MLflow · LLMOps · AgentOps · Evaluation · Observability |
+| **Cloud & DevOps** | AWS · Docker · Linux · Git · CI/CD |
+| **Systems Integration** | REST APIs · Webhooks · CRM · ERP |
 
 </details>
 
